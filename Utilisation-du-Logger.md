@@ -8,3 +8,10 @@ Comme par exemple :
 * Logger.setName
 * etc....
 
+De plus, il y a le formateur qui va permettre au développeur de formater le log comme il le souhaite avec les fonctions:
+* all
+* name
+* name, level
+* name, date
+* level, name
+* etc...
