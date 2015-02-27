@@ -1,4 +1,4 @@
-# Utilisation du Logger
+# Installation du Logger
 
 Le Logger va vous permettre de connaitre l'état de fonctionnement de votre projet lors de son exécution.
 
