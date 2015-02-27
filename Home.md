@@ -6,6 +6,6 @@ Dans ce Wiki vous trouverez une documentation du programme ainsi qu'une méthode
 
 ## Prérequis pour utiliser notre Logger
 
-Faire un clic droit sur le nom de votre projet pusi cliquer sur la ligne "Build Path" puis sur "Add External Archives"
-Choisissez la librairie Logger-KCW.jar se situant dans votre système de fichier.
-Ensuite importez le fichier config.properties dans votre dossier src.
+ Faire un clic droit sur le nom de votre projet pusi cliquer sur la ligne "Build Path" puis sur "Add External Archives".
+ Choisissez la librairie Logger-KCW.jar se situant dans votre système de fichier.
+ Ensuite importez le fichier config.properties dans votre dossier src.
