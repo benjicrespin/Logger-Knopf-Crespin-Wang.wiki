@@ -2,11 +2,12 @@
 
 Le fichier .properties va nous permettre de gérer le formatage des logs à afficher ou à stocker.
 
-Dans ce fichier, vous allez pouvoir régler plusiseurs paramètres comme par exemple : 
+Dans ce fichier, vous allez pouvoir régler plusieurs paramètres comme par exemple : 
 
-    level=DEBUG
+    level=DEBUG (autre cas possible : INFO, ERROR)
     formator=test
-    target1=console
-    target2=DB
-    target3=file
-    target3.path=../log/log.txt`
+    console=true
+    target2=./src/log/log.txt
+    target3=./src/rlog/rlog.txt
+    target4=
+    target5=
